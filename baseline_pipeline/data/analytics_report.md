@@ -1,6 +1,6 @@
-# Trade analytics — 2026-12-18 01:24 UTC
+# Trade analytics — 2026-12-19 01:11 UTC
 
-Pipeline log rows: 310 | pipeline fills: 0 (excluded 75 earlier basket-symbol fills from before the first pipeline run 2026-09-30 00:06 UTC)
+Pipeline log rows: 315 | pipeline fills: 0 (excluded 75 earlier basket-symbol fills from before the first pipeline run 2026-09-30 00:06 UTC)
 
 ## Fills
 
@@ -10,7 +10,7 @@ _No basket fills yet — slippage, stop discipline and P&L need live-paper trade
 
 ```
         bucket  n  mean_predicted_proba  actual_expansion_rate
-(0.045, 0.273] 90              0.204389               0.300000
-(0.273, 0.405] 88              0.330443               0.420455
-(0.405, 0.646] 87              0.505391               0.666667
+(0.045, 0.273] 91              0.203516               0.296703
+(0.273, 0.405] 90              0.330044               0.411111
+(0.405, 0.646] 89              0.506584               0.674157
 ```
